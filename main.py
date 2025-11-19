@@ -2,7 +2,7 @@ from fastapi import FastAPI,Form,Body,File,UploadFile
 from pydantic1 import General,location
 app=FastAPI()
 
-#Srinivasan
+#Srinivasan dev2 well well well
 
 
 @app.get('/basic')
