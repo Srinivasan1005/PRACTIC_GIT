@@ -2,6 +2,9 @@ from fastapi import FastAPI,Form,Body,File,UploadFile
 from pydantic1 import General,location
 app=FastAPI()
 
+#Srinivasan dev2 well well well
+
+
 @app.get('/basic')
 def checking():
     a={'1','2','3','4'}# it will many datas becuse the Return jssonresponce() it convert in the format
